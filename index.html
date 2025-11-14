@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechTorch | Empowering Through Technology</title>
+  <link rel="stylesheet" href="index.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">TechTorch</div>
+    <nav class="nav">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Empowering You Through Technology</h1>
+      <p>Mentorship, Training, Development & Innovation</p>
+      <a href="#services" class="btn">Explore Services</a>
+    </div>
+    <div class="hero-3d-box"></div>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="service-cards">
+      <a href="mentirship.html">
+        <div class="card rotate">
+        <h3>Mentorship</h3>
+        <p>One-on-one guidance from industry experts.</p>
+      </div>
+      </a>
+      <div class="card rotate">
+        <h3>Tech Training</h3>
+        <p>Workshops & bootcamps on the latest technologies.</p>
+      </div>
+      <div class="card rotate">
+        <h3>Website Development</h3>
+        <p>Responsive, modern, and scalable websites.</p>
+      </div>
+      <div class="card rotate">
+        <h3>Innovation Labs</h3>
+        <p>R&D and prototyping for emerging tech solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About TechTorch</h2>
+    <p>We are a team of tech enthusiasts committed to equipping individuals and businesses with the skills and tools they need to thrive in the digital age.</p>
+  </section>
+  <section id="staffs" class="staffs">
+     <div>
+       <h2>Our Staffs</h2>
+       <p>Meet the talented individuals who make TechTorch possible.</p>
+     </div>
+     <div class="staff-cards">
+       <div class="card rotate">
+         <img width="400px" src="handy.jpg" alt="Staff 1" />
+         <h3>Gabriel Emmanuel</h3>
+         <p>CEO & Founder</p>
+       </div>
+       <div class="card rotate" id="manager">
+         <img width="400px" src="manager.jpg" alt="Staff 2" />
+         <h3>Fotune Tadese</h3>
+         <p>managing director</p>
+     </div>
+  </section>
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form action="https://formspree.io/f/movyvran" method="POST">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+  <script>
+document.getElementById("contact-form").addEventListener("submit", function(e) {
+  e.preventDefault(); // Prevent default form submission
+
+  const formData = {
+    name: e.target.name.value,
+    email: e.target.email.value,
+    message: e.target.message.value
+  };
+
+  fetch("https://formspree.io/f/yourFormID", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(formData)
+  }).then(response => {
+    if (response.ok) {
+      alert("Message sent successfully!");
+    } else {
+      alert("There was an error sending your message.");
+    }
+  });
+});
+</script>
+
+
+  <footer>
+    <p></p>
+    <p>&copy; 2025 TechTorch. All rights reserved.</p>
+  </footer>
+
+  <script src="Gabescript.js"></script>
+</body>
+</html>
